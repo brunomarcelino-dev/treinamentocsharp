@@ -1,6 +1,10 @@
 ﻿Console.WriteLine("Olá, mundo!");
 
-int num1 = 10;
-int num2 = 15;
+Console.Write("Digite o número 1: " );
+int num1 = int.Parse(Console.ReadLine());
+Console.Write("Digite o número 2: " );
+int num2 = int.Parse(Console.ReadLine());
 
-Console.WriteLine(num1 + num2);
+Console.WriteLine("A soma dos dois numeros digitados eh: " + (num1 + num2));
+
+
