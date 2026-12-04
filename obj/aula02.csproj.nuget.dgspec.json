@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\aula02\\aula02.csproj": {}
+    "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\Aula02\\aula02.csproj": {}
   },
   "projects": {
-    "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\aula02\\aula02.csproj": {
+    "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\Aula02\\aula02.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\aula02\\aula02.csproj",
+        "projectUniqueName": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\Aula02\\aula02.csproj",
         "projectName": "aula02",
-        "projectPath": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\aula02\\aula02.csproj",
+        "projectPath": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\Aula02\\aula02.csproj",
         "packagesPath": "C:\\Users\\bruno\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\aula02\\obj\\",
+        "outputPath": "C:\\Users\\bruno\\OneDrive\\Documentos\\C# - Estudos\\Aulas - CANAL CFB\\Aula02\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\bruno\\AppData\\Roaming\\NuGet\\NuGet.Config"
